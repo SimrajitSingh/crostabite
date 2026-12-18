@@ -1,0 +1,10 @@
+html { font-size: 16px; }
+body { font-family: 'DM Sans', sans-serif; }
+.display-font { font-family: 'Barlow Condensed', sans-serif; }
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.form-input { width:100%; border:1px solid #e5e7eb; border-radius:.75rem; padding:.75rem 1rem; font-size:.875rem; background:#fff; outline:none; transition:border-color .2s; }
+.form-input:focus { border-color:#E6392F; }
+.form-label { font-size:.75rem; font-weight:600; color:#6b7280; margin-bottom:.25rem; display:block; }
+.payment-option:has(input:checked) { border-color:#E6392F; background:#FFF0EE; }
+#product-modal.flex { display:flex; }
